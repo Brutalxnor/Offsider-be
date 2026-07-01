@@ -1,0 +1,2161 @@
+{
+  "team:includeDeleted=false": {
+    "data": [
+      {
+        "id": "621aa5af-92bb-42fe-b543-70b73c6a123e",
+        "email": "yomnaabdelsalam810@gmail.com",
+        "full_name": "Youmna Abdelsalam",
+        "role": "engineer",
+        "created_at": "2026-04-12T07:59:51.406972+00:00",
+        "updated_at": "2026-04-12T08:03:00.859+00:00",
+        "department": "Engineering",
+        "position": "Full-Stack Developer",
+        "phone": "01020241906",
+        "hire_date": "2026-04-12",
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/621aa5af-92bb-42fe-b543-70b73c6a123e/avatar-1776770388280.jpg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "female",
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "6df1f0e0-5ddc-48a8-a71d-aa4e97989067",
+        "email": "ahmedmohsen8a8a@gmail.com",
+        "full_name": "Ahmed Mohsen",
+        "role": "media_buyer",
+        "created_at": "2026-01-27T10:52:34.238246+00:00",
+        "updated_at": "2026-01-27T11:05:24.566+00:00",
+        "department": "Marketing",
+        "position": "Media Buyer Specialist",
+        "phone": "+201090565924",
+        "hire_date": "2026-01-27",
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/6df1f0e0-5ddc-48a8-a71d-aa4e97989067/avatar-1769526374007.jpg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "male",
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+        "email": "doaamahdy49@gmail.com",
+        "full_name": "Doaa Mahdy",
+        "role": "engineer",
+        "created_at": "2026-01-14T14:01:23.672478+00:00",
+        "updated_at": "2026-06-14T12:36:28.114+00:00",
+        "department": "Engineer",
+        "position": "Software Developer",
+        "phone": "01019848113",
+        "hire_date": "2026-01-14",
+        "avatar_url": null,
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "female",
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+        "email": "mohamedOSFekry@gmail.com",
+        "full_name": "Mohamed Osama",
+        "role": "team_leader",
+        "created_at": "2025-10-26T06:54:02.080544+00:00",
+        "updated_at": "2026-06-10T08:50:30.274+00:00",
+        "department": "Engineering",
+        "position": "Lead Full-Stack Developer",
+        "phone": "01004365707",
+        "hire_date": "2025-10-26",
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/77dd0382-5ff2-463f-894c-cf0a2bb2214c/avatar-1781100791560.jpg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "male",
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+        "email": "Rawanmohamedhassan2001@gmail.com",
+        "full_name": "Rawan Mohamed",
+        "role": "team_leader",
+        "created_at": "2025-10-26T06:48:45.99187+00:00",
+        "updated_at": "2026-06-09T13:34:21.525+00:00",
+        "department": "Engineering",
+        "position": "Full-Stack Engineer",
+        "phone": "01122932666",
+        "hire_date": "2025-09-28",
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/97b9c26d-91fc-4417-9b27-63e7724b7dbb/avatar-1767521248217.jpg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "female",
+        "additional_roles": [
+          "team_leader",
+          "engineer"
+        ],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "cfcc9b98-364b-4ac2-8284-24ba42bfca7b",
+        "email": "alaaehap492002@gmail.com",
+        "full_name": "Alaa Ehab",
+        "role": "hr",
+        "created_at": "2025-10-23T16:01:14.730454+00:00",
+        "updated_at": "2026-06-10T09:06:03.221+00:00",
+        "department": "HR",
+        "position": "HR Specialist",
+        "phone": "",
+        "hire_date": "2025-10-01",
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/cfcc9b98-364b-4ac2-8284-24ba42bfca7b/avatar-1767519558772.jpeg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "female",
+        "additional_roles": [
+          "sales",
+          "strategist"
+        ],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+        "email": "abdullahibrahim007700@gmail.com",
+        "full_name": "Abdullah Ibrahim",
+        "role": "engineer",
+        "created_at": "2025-10-23T14:49:14.445612+00:00",
+        "updated_at": "2026-04-16T14:30:23.402+00:00",
+        "department": "Engineering",
+        "position": "Full-Stack Engineer",
+        "phone": "01003326231",
+        "hire_date": "2025-10-19",
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/a4465dfb-bd70-4caa-99f8-1bfa8044fce2/avatar-1769255545862.png",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": "male",
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "33fac6db-9090-49ff-a75a-f7ae00f7a91c",
+        "email": "youssef@primesoftworks.com",
+        "full_name": "Youssef Tarek",
+        "role": "admin",
+        "created_at": "2025-10-01T12:25:05.343603+00:00",
+        "updated_at": "2025-10-01T12:25:05.343603+00:00",
+        "department": null,
+        "position": null,
+        "phone": null,
+        "hire_date": null,
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/33fac6db-9090-49ff-a75a-f7ae00f7a91c/avatar-1769325622965.jpeg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": null,
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      },
+      {
+        "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+        "email": "ahmed@primesoftworks.com",
+        "full_name": "Ahmed",
+        "role": "admin",
+        "created_at": "2025-09-29T14:32:44.108066+00:00",
+        "updated_at": "2026-01-13T10:59:43.663+00:00",
+        "department": null,
+        "position": null,
+        "phone": null,
+        "hire_date": null,
+        "avatar_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/avatars/41f459f1-8f0c-4d6e-9e5f-2ee565e8d097/avatar-1781096316606.jpg",
+        "status": null,
+        "must_change_password": false,
+        "base_salary": null,
+        "current_salary": null,
+        "gender": null,
+        "additional_roles": [],
+        "is_active": true,
+        "deleted_at": null,
+        "deleted_by": null
+      }
+    ],
+    "createdAt": 1782639361406,
+    "expiresAt": 1782639961406
+  },
+  "projects:41f459f1-8f0c-4d6e-9e5f-2ee565e8d097:role=admin:status=all:limit=0:countOnly=false": {
+    "data": {
+      "projects": [
+        {
+          "id": "7a4e3cb1-9e12-431b-9e79-dff3cc525ea1",
+          "name": "SB-GmbH",
+          "description": "SB-GmbH",
+          "client_id": null,
+          "start_date": "2026-02-04",
+          "end_date": "2026-03-31",
+          "project_type": "application",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2026-03-04T12:16:56.51",
+          "updated_at": "2026-06-25T15:13:49.277",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772626615961-rwl9cu0u3ec.jpg",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "23d353c5-e9ab-4f46-af9f-6b3572492cab",
+          "name": "Uneeb App",
+          "description": "Create a Smart Muslim App for Prayers, Qiblah, Quran and more",
+          "client_id": null,
+          "start_date": "2026-03-15",
+          "end_date": "2026-05-15",
+          "project_type": "Engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-15T11:38:00.499",
+          "updated_at": "2026-06-25T12:11:23.353",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1777996896667-kkbmq5uyajc.png",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "9ce3b11e-28df-46e1-860f-93dbe9d94fcf",
+          "name": "Brokerize",
+          "description": "Brokerage Firm",
+          "client_id": null,
+          "start_date": "2026-03-04",
+          "end_date": "2026-05-04",
+          "project_type": "Engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-04T12:10:46.546",
+          "updated_at": "2026-06-25T12:09:52.253",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772726281127-ftpugycepfr.jpg",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "881fb4ad-bf2c-4cf8-9a24-ffb792afc968",
+          "name": "Babeen System",
+          "description": "CRM, Lead Management and FB automation",
+          "client_id": null,
+          "start_date": "2026-04-12",
+          "end_date": "2026-05-30",
+          "project_type": "CRM",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "33fac6db-9090-49ff-a75a-f7ae00f7a91c",
+          "created_at": "2026-04-30T14:27:59.868",
+          "updated_at": "2026-06-21T09:08:29.032",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1777559277706-n87zcaj16y.PNG",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "33fac6db-9090-49ff-a75a-f7ae00f7a91c",
+            "role": "admin",
+            "full_name": "Youssef Tarek"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            }
+          ]
+        },
+        {
+          "id": "0bcd45ea-067d-4529-83e4-5548ae05a356",
+          "name": "System",
+          "description": "Task managment or Project",
+          "client_id": null,
+          "start_date": "2025-11-25",
+          "end_date": null,
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-25T10:49:05.844",
+          "updated_at": "2026-06-17T12:24:33.997",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/1781098445866.png",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "f028e03e-0108-4015-a143-a48bdb9533d9",
+          "name": "SARMAD Back-End",
+          "description": "SARMAD is a Sleep Wellness Platform with CRM System with Landing Page",
+          "client_id": null,
+          "start_date": "2026-02-03",
+          "end_date": "2026-03-26",
+          "project_type": "CRM System with Landing Page",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-02-04T08:49:45.851",
+          "updated_at": "2026-06-17T07:46:07.092",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1770194998123-ncqhi4mz4yq.PNG",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "b402bcb5-421f-474b-858b-6901a5450e92",
+          "name": "SARMAD Front-End",
+          "description": "SARMAD is a Sleep Wellness Platform with CRM System with Landing Page",
+          "client_id": null,
+          "start_date": "2025-12-30",
+          "end_date": "2026-03-26",
+          "project_type": "CRM System with Landing Page",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-02-04T08:48:34.333",
+          "updated_at": "2026-06-17T07:45:21.522",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1770194927984-gc5h9lubrwv.PNG",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "613b7d12-7cbe-435d-968e-c862287e1782",
+          "name": "Meala5",
+          "description": "Meala5",
+          "client_id": null,
+          "start_date": "2026-06-16",
+          "end_date": "2026-06-16",
+          "project_type": "CRM",
+          "budget": null,
+          "status": "not_started",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2026-06-16T11:48:00.336",
+          "updated_at": "2026-06-16T11:48:00.643199",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1781610478725-s1ln9bszdlm.ico",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            }
+          ]
+        },
+        {
+          "id": "e412b405-b752-43e1-ae20-02de75596471",
+          "name": "AutoCycle",
+          "description": "Used Spare Parts ecom Platform",
+          "client_id": null,
+          "start_date": "2025-07-17",
+          "end_date": "2026-01-31",
+          "project_type": "Web",
+          "budget": null,
+          "status": "completed",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-12-13T08:37:58.9",
+          "updated_at": "2026-06-15T15:23:34.56",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765615076132-cbjgqnqyaok.png",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "d3330cd5-b379-4226-b228-564dbe79d41a",
+          "name": "CollabFlow_FE",
+          "description": "Influencers App",
+          "client_id": null,
+          "start_date": "2026-03-10",
+          "end_date": "2026-05-30",
+          "project_type": "Engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-31T08:57:42.533",
+          "updated_at": "2026-06-15T07:38:20.27",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1774947461149-jdzxzl7dlqn.jpg",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "17e991bb-ff8d-43dd-8702-0005acab0096",
+          "name": "PSW Store Admin",
+          "description": "Admin Dashboard for PSW Store",
+          "client_id": null,
+          "start_date": "2026-05-20",
+          "end_date": "2026-06-30",
+          "project_type": "engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-06-07T12:49:15.64",
+          "updated_at": "2026-06-14T11:51:41.855",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/1781158411002.jpg",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "dd909753-42bf-4ff1-ba3f-97d6363f1c1f",
+          "name": "PSW Store Front",
+          "description": "Single Vendor Marketplace",
+          "client_id": null,
+          "start_date": "2026-05-20",
+          "end_date": "2026-06-30",
+          "project_type": "engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-06-07T12:48:22.671",
+          "updated_at": "2026-06-14T08:57:19.971",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/1781158101546.png",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "661a28e3-b016-49a7-a5e3-4f2b0754695d",
+          "name": "Story Books",
+          "description": "Story Book",
+          "client_id": "061586e3-58b5-4b5d-a049-d1f254689241",
+          "start_date": "2025-11-27",
+          "end_date": null,
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-27T08:35:19.504",
+          "updated_at": "2026-06-11T07:24:42.232",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764232511171-a193b72nv2s.png",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+          ],
+          "assigned_leaders": null,
+          "client": {
+            "id": "061586e3-58b5-4b5d-a049-d1f254689241",
+            "name": "Ibrahim "
+          },
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            }
+          ]
+        },
+        {
+          "id": "8e077eeb-b2d5-4a37-b077-3e48bb5cd080",
+          "name": "Nexus Admin",
+          "description": "Nexus Admin",
+          "client_id": null,
+          "start_date": "2026-03-05",
+          "end_date": "2026-03-05",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2026-03-05T11:43:50.583",
+          "updated_at": "2026-06-10T14:09:27.385",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772711029656-yi1jfzp0jfi.webp",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            }
+          ]
+        },
+        {
+          "id": "639523b1-7c44-4d0f-b9f2-e1f2977907fc",
+          "name": "Voyapex",
+          "description": "Tourism Booking Platform",
+          "client_id": null,
+          "start_date": "2025-09-01",
+          "end_date": "2025-12-15",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-30T08:11:00.697",
+          "updated_at": "2026-06-10T12:58:02.477",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764490258503-q8gtvmbu09.png",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "d3379b15-3e9f-4b44-9358-d36327fac07e",
+          "name": "tttssss",
+          "description": null,
+          "client_id": null,
+          "start_date": "2026-01-13",
+          "end_date": null,
+          "project_type": "design",
+          "budget": null,
+          "status": "archived",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-01-31T11:29:50.981",
+          "updated_at": "2026-06-10T12:22:46.796",
+          "photo_url": null,
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": []
+        },
+        {
+          "id": "fd0391ad-e992-43ab-aff7-a3f115ced194",
+          "name": "Go Work",
+          "description": "Freelance & Job (Hiring) searching Platform ",
+          "client_id": null,
+          "start_date": "2025-10-01",
+          "end_date": "2025-12-31",
+          "project_type": "Web and Mobile",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-12-02T07:50:36.033",
+          "updated_at": "2026-05-17T06:57:06.818",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764661835451-nwf63fyylwb.jpg",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "aa44e06c-5a8d-4a22-94f3-7d2400b59ab0",
+          "name": "Real Estate System Demo",
+          "description": "Real Estate System Demo for Brokers",
+          "client_id": null,
+          "start_date": "2026-04-08",
+          "end_date": "2026-05-30",
+          "project_type": "CRM Sytem",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "33fac6db-9090-49ff-a75a-f7ae00f7a91c",
+          "created_at": "2026-04-30T15:11:51.902",
+          "updated_at": "2026-05-05T15:59:29.996",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1777561909929-hh5windpfat.PNG",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "621aa5af-92bb-42fe-b543-70b73c6a123e",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "33fac6db-9090-49ff-a75a-f7ae00f7a91c",
+            "role": "admin",
+            "full_name": "Youssef Tarek"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "621aa5af-92bb-42fe-b543-70b73c6a123e"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "f8d80cc4-a0e3-4a5c-aaf2-81d734017e05",
+          "name": "Genius",
+          "description": "LMS Platform",
+          "client_id": null,
+          "start_date": "2025-09-15",
+          "end_date": "2025-12-31",
+          "project_type": "Web & Mobile",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-25T13:39:23.557",
+          "updated_at": "2026-04-30T14:58:42.191",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765705866812-sqxvqmogooi.png",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "919d809c-852c-4c51-8a4a-1a2dbe041886",
+          "name": "Quotchly AI",
+          "description": "Life Coach AI WebApp",
+          "client_id": null,
+          "start_date": "2025-10-15",
+          "end_date": "2025-12-31",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-12-13T08:41:03.193",
+          "updated_at": "2026-04-30T14:23:22.349",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765615262403-zp564nazfpn.PNG",
+          "assigned_engineers": [
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "12b1f314-217b-48cb-930a-195a40abda20",
+          "name": "Senny_admin",
+          "description": "Senny_admin",
+          "client_id": null,
+          "start_date": "2025-12-17",
+          "end_date": "2025-12-17",
+          "project_type": "CRM",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-12-17T14:22:59.146",
+          "updated_at": "2026-04-15T07:25:58.259",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765981376469-xi1dlzrar3.webp",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "5c2b6b1e-a2f9-4c79-a6fe-7d7c0abf1a30",
+          "name": "Seeny",
+          "description": "Exterior Spare Parts for Chinese Automobiles",
+          "client_id": null,
+          "start_date": "2025-10-15",
+          "end_date": "2025-12-31",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-27T07:51:17.647",
+          "updated_at": "2026-04-15T07:25:22.941",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765640044416-ydfwaak3uuj.png",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "ed75a3d4-31a2-47ad-924e-117c58c7a183",
+          "name": "CollabFlow_be",
+          "description": "InfluLoop",
+          "client_id": null,
+          "start_date": "2026-03-10",
+          "end_date": "2026-03-31",
+          "project_type": "backend",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2026-03-10T10:43:10.134",
+          "updated_at": "2026-04-09T14:57:12.963",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1773140580916-77hspi1zd8m.png",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "d3501886-b2e0-4630-ba12-6090609f800c",
+          "name": "Voyapex CRM",
+          "description": "Tourism Booking Platform CRM",
+          "client_id": null,
+          "start_date": "2025-11-01",
+          "end_date": "2025-12-16",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-30T07:10:52.916",
+          "updated_at": "2026-04-09T14:53:20.069",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764486650846-vv1vk4zk5e.png",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "1e4b6e49-f835-496f-8652-517bd362c158",
+          "name": "Nexus Employee Mobile",
+          "description": "Nexus Employee Mobile",
+          "client_id": null,
+          "start_date": "2026-01-15",
+          "end_date": "2026-01-16",
+          "project_type": "Mobile Application",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2026-01-15T07:29:30.632",
+          "updated_at": "2026-03-17T07:57:19.727",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1768651273712-wwfs4u7o4p.PNG",
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": []
+        },
+        {
+          "id": "c11bfa7f-d985-49fb-a33f-bfe3a4420973",
+          "name": "Nexus_BE",
+          "description": "Nexus_BE",
+          "client_id": null,
+          "start_date": "2025-12-20",
+          "end_date": "2025-12-31",
+          "project_type": "BE",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-12-20T10:25:15.934",
+          "updated_at": "2026-03-16T12:11:48.595",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1767113007377-nmaw5emxrn.PNG",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "e8123e3c-eea2-403e-b67d-ce33dc812a4a",
+          "name": "Hadeer Website",
+          "description": "Hadeer Website for Home Furniture",
+          "client_id": null,
+          "start_date": "2026-03-12",
+          "end_date": "2026-03-15",
+          "project_type": "Engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-15T11:36:48.969",
+          "updated_at": "2026-03-15T12:06:16.807",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1773576374992-pqp6phfeakm.jpg",
+          "assigned_engineers": [
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "94c96d1c-13b6-42d2-9d89-422ff4e6c3eb",
+          "name": "PDM",
+          "description": "Prime Digital Marketing",
+          "client_id": null,
+          "start_date": "2026-03-01",
+          "end_date": "2026-03-04",
+          "project_type": "Engineering",
+          "budget": null,
+          "status": "completed",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-04T12:06:40.844",
+          "updated_at": "2026-03-15T11:38:38.71",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772626039346-7esbpfby8iq.png",
+          "assigned_engineers": [
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "c29f4b51-cb0c-49bd-b9cf-cce46a5be610",
+          "name": "Prime Softworks ReBranding",
+          "description": "ReBrand Prime Softworks",
+          "client_id": null,
+          "start_date": "2026-01-27",
+          "end_date": "2026-01-29",
+          "project_type": "design",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-01-27T10:57:45.855",
+          "updated_at": "2026-03-12T12:02:11.899",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772018765008-7uf28ch5t9v.png",
+          "assigned_engineers": [
+            "6df1f0e0-5ddc-48a8-a71d-aa4e97989067",
+            "ce30cdff-8449-4eb9-93f3-40d7765929ff",
+            "e932a1ae-0d0a-46b9-9bd9-c5d625b534fd",
+            "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "6df1f0e0-5ddc-48a8-a71d-aa4e97989067"
+            },
+            {
+              "engineer_id": "ce30cdff-8449-4eb9-93f3-40d7765929ff"
+            },
+            {
+              "engineer_id": "e932a1ae-0d0a-46b9-9bd9-c5d625b534fd"
+            },
+            {
+              "engineer_id": "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+            }
+          ]
+        },
+        {
+          "id": "b1726f4c-a2e4-40c3-87dc-e9c383f26519",
+          "name": "Slunara",
+          "description": "Develop Slunara Website for Accessories",
+          "client_id": null,
+          "start_date": "2026-03-10",
+          "end_date": "2026-03-12",
+          "project_type": "Engineer",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-10T10:54:47.388",
+          "updated_at": "2026-03-11T12:01:23.939",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1773140086744-vtmg5ia381g.png",
+          "assigned_engineers": [
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "7cf34a99-df21-4294-88df-e713dd6965a3",
+          "name": "Prime Digital Marketing",
+          "description": "Prime Digital Marketing Tasks",
+          "client_id": null,
+          "start_date": "2026-02-18",
+          "end_date": "2026-05-31",
+          "project_type": "design",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-02-25T11:24:02.852",
+          "updated_at": "2026-03-11T09:17:17.282",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772018641106-j5gbv2122o.png",
+          "assigned_engineers": [
+            "6df1f0e0-5ddc-48a8-a71d-aa4e97989067",
+            "8dedd16e-e8ac-4f5b-8851-a9815b481448",
+            "ce30cdff-8449-4eb9-93f3-40d7765929ff",
+            "e932a1ae-0d0a-46b9-9bd9-c5d625b534fd",
+            "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "6df1f0e0-5ddc-48a8-a71d-aa4e97989067"
+            },
+            {
+              "engineer_id": "8dedd16e-e8ac-4f5b-8851-a9815b481448"
+            },
+            {
+              "engineer_id": "ce30cdff-8449-4eb9-93f3-40d7765929ff"
+            },
+            {
+              "engineer_id": "e932a1ae-0d0a-46b9-9bd9-c5d625b534fd"
+            },
+            {
+              "engineer_id": "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+            }
+          ]
+        },
+        {
+          "id": "057d5f0f-37fd-405e-8f37-6015dee01842",
+          "name": "E-commerce Product",
+          "description": "A fully Integrated e-commerce website, including the Admin Dashboard",
+          "client_id": null,
+          "start_date": "2026-01-06",
+          "end_date": "2026-02-28",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-01-06T14:16:56.221",
+          "updated_at": "2026-03-10T12:35:26.091",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1767709013494-wrmozwdxq5j.jpg",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "c957dcd1-5d14-4177-a4a2-71e620041079",
+          "name": "Go Fit",
+          "description": "Build the Go Fit Website Revamp",
+          "client_id": null,
+          "start_date": "2026-03-09",
+          "end_date": "2026-03-10",
+          "project_type": "Engineering",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-03-10T10:23:22.406",
+          "updated_at": "2026-03-10T11:31:13.179",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1773138200926-63anvlociq.PNG",
+          "assigned_engineers": [
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            }
+          ]
+        },
+        {
+          "id": "4e2d220e-15b8-4caf-a9ca-170e9c65dc4c",
+          "name": "Nexus mobile",
+          "description": "Nexus mobile",
+          "client_id": null,
+          "start_date": "2025-12-23",
+          "end_date": "2025-12-31",
+          "project_type": "Mobile",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-12-23T15:53:35.562",
+          "updated_at": "2026-03-04T12:23:00.081",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1767112984775-k7nb367dgfr.PNG",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "51ef623c-9039-4540-a22c-8f2f0c1380c8",
+          "name": "off-plan",
+          "description": "off-plan",
+          "client_id": null,
+          "start_date": "2025-10-01",
+          "end_date": "2025-12-14",
+          "project_type": "WEB",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-12-15T13:21:55.559",
+          "updated_at": "2026-03-04T12:14:19.888",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1767113064926-bmcoi6i8wiq.png",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "272135a9-6450-4199-bc5c-20eb929905d2",
+          "name": "Product_BE",
+          "description": "Product_Be",
+          "client_id": null,
+          "start_date": "2026-02-01",
+          "end_date": "2026-03-31",
+          "project_type": "Web",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2026-03-04T12:06:05.05",
+          "updated_at": "2026-03-04T12:09:38.695",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772626069191-0m21krktu9vp.jpeg",
+          "assigned_engineers": [
+            "37e57698-1bb3-4e50-bb2f-eb55325dd5aa",
+            "692bf484-2909-4ece-8e22-1faf8ae65fa6",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "37e57698-1bb3-4e50-bb2f-eb55325dd5aa"
+            },
+            {
+              "engineer_id": "692bf484-2909-4ece-8e22-1faf8ae65fa6"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "e1bb389d-a74b-4632-a756-96c8a76172a5",
+          "name": "Slunara",
+          "description": "Accessories Brand",
+          "client_id": null,
+          "start_date": "2026-02-15",
+          "end_date": "2026-03-10",
+          "project_type": "design",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-02-25T11:16:39.41",
+          "updated_at": "2026-02-25T11:35:09.425",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772018197652-dtb156ivfo.png",
+          "assigned_engineers": [
+            "6df1f0e0-5ddc-48a8-a71d-aa4e97989067",
+            "ce30cdff-8449-4eb9-93f3-40d7765929ff",
+            "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "6df1f0e0-5ddc-48a8-a71d-aa4e97989067"
+            },
+            {
+              "engineer_id": "ce30cdff-8449-4eb9-93f3-40d7765929ff"
+            },
+            {
+              "engineer_id": "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+            }
+          ]
+        },
+        {
+          "id": "f4c25dbc-86e3-4acf-a1fc-450e54c6f3c4",
+          "name": "Aqua Profumo",
+          "description": "Perfumes Brand",
+          "client_id": null,
+          "start_date": "2026-02-10",
+          "end_date": "2026-03-10",
+          "project_type": "design",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2026-02-25T11:27:39.935",
+          "updated_at": "2026-02-25T11:29:58.966",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1772018858370-0om67m8cvss.png",
+          "assigned_engineers": [
+            "6df1f0e0-5ddc-48a8-a71d-aa4e97989067",
+            "ce30cdff-8449-4eb9-93f3-40d7765929ff",
+            "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "6df1f0e0-5ddc-48a8-a71d-aa4e97989067"
+            },
+            {
+              "engineer_id": "ce30cdff-8449-4eb9-93f3-40d7765929ff"
+            },
+            {
+              "engineer_id": "ffcb63cf-5850-458a-b04d-e36e9ba5e4eb"
+            }
+          ]
+        },
+        {
+          "id": "b3beed80-36a8-46f7-8f23-3f313788e3f9",
+          "name": "NEXUS",
+          "description": "NEXUS",
+          "client_id": null,
+          "start_date": "2025-12-20",
+          "end_date": "2025-12-31",
+          "project_type": "WEB",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-12-20T10:24:06.843",
+          "updated_at": "2026-02-11T16:07:43.465",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1767112996340-dooe9ee23d.PNG",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "218e1469-0eb0-46b6-9a8d-fd0ec4945d97",
+          "name": "Norkom Zawag",
+          "description": "Islamic Dating Web App",
+          "client_id": null,
+          "start_date": "2025-10-18",
+          "end_date": "2025-12-31",
+          "project_type": "Web & Mobile",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-12-13T09:00:12.311",
+          "updated_at": "2026-01-24T11:49:30.435",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765616410094-pi4iipkices.png",
+          "assigned_engineers": [
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            null
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": null
+            }
+          ]
+        },
+        {
+          "id": "1b7303ef-914f-44ec-adaa-5d4f16fe22dc",
+          "name": "Godzilla",
+          "description": "Fitness-Community Web\\App",
+          "client_id": null,
+          "start_date": "2025-09-15",
+          "end_date": "2026-01-31",
+          "project_type": "Mobile App, Web App",
+          "budget": null,
+          "status": "in_progress",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-11-27T10:09:04.354",
+          "updated_at": "2026-01-06T13:56:23.271",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764238139183-g2wuvo9t9k.png",
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c",
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            },
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "2d44a018-759a-4ac1-bc0b-c917c7e414c9",
+          "name": "Norkom Funnels",
+          "description": "Norkom Funnels for Sheghlat",
+          "client_id": null,
+          "start_date": "2025-10-17",
+          "end_date": "2025-12-31",
+          "project_type": "Web",
+          "budget": null,
+          "status": "completed",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-12-13T09:03:07.416",
+          "updated_at": "2025-12-13T09:03:28.798",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1765616586881-t3tvq11dymf.PNG",
+          "assigned_engineers": [
+            "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "a4465dfb-bd70-4caa-99f8-1bfa8044fce2"
+            }
+          ]
+        },
+        {
+          "id": "29317c39-6f29-4a95-8d7b-6cec5b0f1870",
+          "name": "Maqar Admin",
+          "description": "Real Estate ready Units Booking Platform Maqar-Admin",
+          "client_id": null,
+          "start_date": "2025-08-15",
+          "end_date": "2025-11-25",
+          "project_type": "Web",
+          "budget": null,
+          "status": "completed",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-25T08:44:57.176",
+          "updated_at": "2025-12-13T08:25:38.607",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764060295419-s59q5e8582h.png",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "19c1b5b1-a373-4c07-a237-2affc9a316c2",
+          "name": "Maqar",
+          "description": "Real Estate ready Units Booking Platform",
+          "client_id": null,
+          "start_date": "2025-11-26",
+          "end_date": "2025-11-20",
+          "project_type": "Web",
+          "budget": null,
+          "status": "completed",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-26T10:03:56.944",
+          "updated_at": "2025-12-13T08:24:34.546",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1764151436682-44av97ggs0s.png",
+          "assigned_engineers": [
+            "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "97b9c26d-91fc-4417-9b27-63e7724b7dbb",
+            "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c"
+            },
+            {
+              "engineer_id": "97b9c26d-91fc-4417-9b27-63e7724b7dbb"
+            },
+            {
+              "engineer_id": "ffa05795-c37d-4bb4-a569-55b8e7f67255"
+            }
+          ]
+        },
+        {
+          "id": "ee58bd41-50c3-421e-b747-cb6a32fdd39f",
+          "name": "test proj",
+          "description": null,
+          "client_id": null,
+          "start_date": "2025-11-29",
+          "end_date": "2025-12-04",
+          "project_type": "mob",
+          "budget": null,
+          "status": "archived",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-11-29T10:50:22.988",
+          "updated_at": "2025-12-13T08:13:07.811",
+          "photo_url": null,
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": []
+        },
+        {
+          "id": "cd814fea-6d37-45ed-911a-55b7c10a99f5",
+          "name": "SSSS",
+          "description": "SSSS",
+          "client_id": null,
+          "start_date": "2025-11-21",
+          "end_date": "2025-12-03",
+          "project_type": "SSSS",
+          "budget": null,
+          "status": "archived",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-20T08:43:31.55",
+          "updated_at": "2025-11-29T09:40:20.938",
+          "photo_url": "https://ryzbenfprelzlwsjpkdg.supabase.co/storage/v1/object/public/project-photos/projects/1763628210214-vjti9ufhu2.jpg",
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": []
+        },
+        {
+          "id": "ca80b66e-d73f-4383-98c1-9e2a1a0b1398",
+          "name": "GGG",
+          "description": "GGG",
+          "client_id": null,
+          "start_date": "2025-11-20",
+          "end_date": "2025-11-21",
+          "project_type": "gggg",
+          "budget": null,
+          "status": "archived",
+          "created_by": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+          "created_at": "2025-11-20T08:00:21.745",
+          "updated_at": "2025-11-25T07:25:26.235",
+          "photo_url": null,
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "77dd0382-5ff2-463f-894c-cf0a2bb2214c",
+            "role": "team_leader",
+            "full_name": "Mohamed Osama"
+          },
+          "project_engineers": []
+        },
+        {
+          "id": "0db5e17a-1fef-431c-95ec-86f5a677f05f",
+          "name": "GoWork",
+          "description": "Upwork like platform",
+          "client_id": null,
+          "start_date": "2025-11-19",
+          "end_date": "2025-12-31",
+          "project_type": "Web App & Native Mobile App",
+          "budget": null,
+          "status": "archived",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-11-19T10:06:02.209",
+          "updated_at": "2025-11-25T07:25:07.025",
+          "photo_url": null,
+          "assigned_engineers": [
+            "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+          ],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": [
+            {
+              "engineer_id": "092825e8-8c6f-4aa8-883c-8e8e9cadbe7c"
+            }
+          ]
+        },
+        {
+          "id": "66bfa683-22c4-4a75-aa62-dd7fbea54174",
+          "name": "rerererr",
+          "description": "cecdcsdvsf",
+          "client_id": null,
+          "start_date": "2025-10-24",
+          "end_date": null,
+          "project_type": "ccsdc",
+          "budget": null,
+          "status": "archived",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-10-26T15:00:15.865",
+          "updated_at": "2025-10-28T08:09:20.624",
+          "photo_url": null,
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": []
+        },
+        {
+          "id": "5efa1a1b-3be2-4d2c-afef-68beb9b6e8e6",
+          "name": "cdwscs",
+          "description": null,
+          "client_id": null,
+          "start_date": "2025-10-26",
+          "end_date": null,
+          "project_type": "cdcsc",
+          "budget": null,
+          "status": "archived",
+          "created_by": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+          "created_at": "2025-10-26T14:29:49.868",
+          "updated_at": "2025-10-28T08:09:17.907",
+          "photo_url": null,
+          "assigned_engineers": [],
+          "assigned_leaders": null,
+          "client": null,
+          "created_by_profile": {
+            "id": "41f459f1-8f0c-4d6e-9e5f-2ee565e8d097",
+            "role": "admin",
+            "full_name": "Ahmed"
+          },
+          "project_engineers": []
+        }
+      ]
+    },
+    "createdAt": 1782639361408,
+    "expiresAt": 1782639661408
+  }
+}
