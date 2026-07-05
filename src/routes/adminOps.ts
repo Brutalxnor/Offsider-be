@@ -20,6 +20,11 @@ const ALLOWED_ROLES = [
   "media_buyer",
 ];
 
+function hasPermission(user: Request["user"], key: string): boolean {
+  const permissions: string[] = user?.user_metadata?.permissions || [];
+  return permissions.includes(key);
+}
+
 router.use(requireAuth);
 
 // GET /api/admin-ops  — list admin operations
@@ -29,7 +34,7 @@ router.get("/", async (req: Request, res: Response) => {
     const user = req.user!;
 
     const userRole = user.user_metadata?.role;
-    if (!ALLOWED_ROLES.includes(userRole)) {
+    if (!ALLOWED_ROLES.includes(userRole) && !hasPermission(user, "tasks.manage")) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -110,12 +115,13 @@ router.post("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
     const userRole = profile?.role || "engineer";
-    if (!ALLOWED_ROLES.includes(userRole)) {
+    const profilePermissions: string[] = profile?.permissions || [];
+    if (!ALLOWED_ROLES.includes(userRole) && !profilePermissions.includes("tasks.manage")) {
       return res.status(403).json({ error: "Access denied" });
     }
 

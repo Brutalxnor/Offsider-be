@@ -163,11 +163,15 @@ router.delete("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
-    if (profile?.role !== "admin" && profile?.role !== "owner") {
+    if (
+      profile?.role !== "admin" &&
+      profile?.role !== "owner" &&
+      !(profile?.permissions || []).includes("clients.manage")
+    ) {
       return res.status(403).json({ error: "Forbidden: Only admins can delete clients" });
     }
 

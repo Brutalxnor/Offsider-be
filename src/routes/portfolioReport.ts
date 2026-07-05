@@ -11,14 +11,15 @@ router.get("/", async (req: Request, res: Response) => {
     const supabase = req.supabase!;
     const user = req.user!;
 
-    // Check admin role
+    // Check admin role, or an individually granted projects.view/projects.manage permission
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
-    if (profile?.role !== "admin") {
+    const profilePermissions: string[] = profile?.permissions || [];
+    if (profile?.role !== "admin" && !profilePermissions.some((p) => ["projects.view", "projects.manage"].includes(p))) {
       return res.status(403).json({ error: "Admin only" });
     }
 

@@ -6,6 +6,14 @@ const router = Router();
 // All project routes require an authenticated user.
 router.use(requireAuth);
 
+function hasPermission(user: Request["user"], key: string): boolean {
+  const permissions: string[] = user?.user_metadata?.permissions || [];
+  return permissions.includes(key);
+}
+
+const VIEW_ROLES = ["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"];
+const VIEW_PERMISSIONS = ["projects.view", "projects.manage", "tasks.manage"];
+
 router.get("/", async (req: Request, res: Response) => {
   try {
     const supabase = req.supabase!;
@@ -13,7 +21,10 @@ router.get("/", async (req: Request, res: Response) => {
 
     const userRole = user.user_metadata?.role;
 
-    if (!["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"].includes(userRole)) {
+    if (
+      !VIEW_ROLES.includes(userRole) &&
+      !VIEW_PERMISSIONS.some((p) => hasPermission(user, p))
+    ) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -78,7 +89,7 @@ router.post("/", async (req: Request, res: Response) => {
     const user = req.user!;
 
     const userRole = user.user_metadata?.role;
-    if (!["manager", "admin", "team_leader"].includes(userRole)) {
+    if (!["manager", "admin", "team_leader"].includes(userRole) && !hasPermission(user, "projects.manage")) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -149,7 +160,7 @@ router.patch("/", async (req: Request, res: Response) => {
     const user = req.user!;
 
     const userRole = user.user_metadata?.role;
-    if (!["manager", "admin"].includes(userRole)) {
+    if (!["manager", "admin"].includes(userRole) && !hasPermission(user, "projects.manage")) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -232,7 +243,7 @@ router.delete("/", async (req: Request, res: Response) => {
     const user = req.user!;
 
     const userRole = user.user_metadata?.role;
-    if (!["manager", "admin"].includes(userRole)) {
+    if (!["manager", "admin"].includes(userRole) && !hasPermission(user, "projects.manage")) {
       return res.status(403).json({ error: "Access denied" });
     }
 

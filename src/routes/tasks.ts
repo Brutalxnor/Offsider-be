@@ -10,6 +10,14 @@ const router = Router();
 // All task routes require an authenticated user.
 router.use(requireAuth);
 
+function hasPermission(user: Request["user"], key: string): boolean {
+  const permissions: string[] = user?.user_metadata?.permissions || [];
+  return permissions.includes(key);
+}
+
+const TASK_ROLES = ["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"];
+const TASK_PERMISSIONS = ["projects.view", "projects.manage", "tasks.manage"];
+
 // GET /api/tasks  — list tasks (role-scoped, filtered)
 router.get("/", async (req: Request, res: Response) => {
   try {
@@ -18,7 +26,7 @@ router.get("/", async (req: Request, res: Response) => {
 
     const userRole = user.user_metadata?.role;
 
-    if (!["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"].includes(userRole)) {
+    if (!TASK_ROLES.includes(userRole) && !TASK_PERMISSIONS.some((p) => hasPermission(user, p))) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -156,13 +164,17 @@ router.post("/", async (req: Request, res: Response) => {
     // ✅ Fetch User Role
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
     const userRole = profile?.role || "engineer";
+    const profilePermissions: string[] = profile?.permissions || [];
 
-    if (!["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"].includes(userRole)) {
+    if (
+      !TASK_ROLES.includes(userRole) &&
+      !TASK_PERMISSIONS.some((p) => profilePermissions.includes(p))
+    ) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -288,11 +300,12 @@ router.patch("/", async (req: Request, res: Response) => {
     // ✅ Fetch User Role
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
     const userRole = profile?.role || "engineer";
+    const profilePermissions: string[] = profile?.permissions || [];
 
     const body = req.body;
     const {
@@ -350,8 +363,8 @@ router.patch("/", async (req: Request, res: Response) => {
 
     // ✅ Handle Verification Request
     if (verifyTask) {
-      // Only Admins/Managers/Leaders can verify
-      const canVerify = ["admin", "manager", "team_leader"].includes(userRole);
+      // Only Admins/Managers/Leaders (or tasks.manage permission) can verify
+      const canVerify = ["admin", "manager", "team_leader"].includes(userRole) || profilePermissions.includes("tasks.manage");
       if (!canVerify) {
         return res.status(403).json({ error: "Permission denied to verify tasks" });
       }
@@ -570,7 +583,7 @@ router.get("/time-report", async (req: Request, res: Response) => {
   try {
     const user = req.user!;
     const userRole = user.user_metadata?.role;
-    if (!["admin", "manager", "team_leader"].includes(userRole)) {
+    if (!["admin", "manager", "team_leader"].includes(userRole) && !hasPermission(user, "tasks.manage")) {
       return res.status(403).json({ error: "Access denied" });
     }
 
@@ -669,7 +682,7 @@ router.post("/timer", async (req: Request, res: Response) => {
         // Check Permissions if acting on another user's timer
         if (targetUserId !== user.id) {
             const userRole = user.user_metadata?.role;
-            if (!["admin", "team_leader"].includes(userRole)) {
+            if (!["admin", "team_leader"].includes(userRole) && !hasPermission(user, "tasks.manage")) {
                 return res.status(403).json({ error: "Permission denied. Only Admins or Team Leaders can control other users' timers." });
             }
         }
