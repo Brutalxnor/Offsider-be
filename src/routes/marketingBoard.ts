@@ -8,6 +8,13 @@ const router = Router();
 // All marketing-board routes require an authenticated user.
 router.use(requireAuth);
 
+const BOARD_ROLES = ["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"];
+
+function hasPermission(user: Request["user"], key: string): boolean {
+    const permissions: string[] = user?.user_metadata?.permissions || [];
+    return permissions.includes(key);
+}
+
 // GET /api/marketing-board  — list marketing board tasks
 router.get("/", async (req: Request, res: Response) => {
     try {
@@ -16,7 +23,7 @@ router.get("/", async (req: Request, res: Response) => {
 
         const userRole = user.user_metadata?.role;
 
-        if (!["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"].includes(userRole)) {
+        if (!BOARD_ROLES.includes(userRole) && !hasPermission(user, "tasks.manage")) {
             return res.status(403).json({ error: "Access denied" });
         }
 
@@ -82,13 +89,14 @@ router.post("/", async (req: Request, res: Response) => {
 
         const { data: profile } = await supabase
             .from("profiles")
-            .select("role")
+            .select("role, permissions")
             .eq("id", user.id)
             .single();
 
         const userRole = profile?.role || "engineer";
+        const profilePermissions: string[] = profile?.permissions || [];
 
-        if (!["engineer", "team_leader", "manager", "admin", "graphic_designer", "strategist", "media_buyer"].includes(userRole)) {
+        if (!BOARD_ROLES.includes(userRole) && !profilePermissions.includes("tasks.manage")) {
             return res.status(403).json({ error: "Access denied" });
         }
 

@@ -16,8 +16,11 @@ const router = Router();
 router.use(requireAuth);
 
 // POST /api/upload  (multipart) fields: file, bucket, path, [upsert]
+// Uses the service-role client — this route is a trusted backend gateway
+// (the browser never talks to Supabase Storage directly), so it bypasses
+// storage.objects RLS the same way /api/upload/sign already does. Avoids
+// needing a bespoke RLS policy per bucket.
 router.post("/", upload.single("file"), async (req: Request, res: Response) => {
-  const supabase = req.supabase!;
   const file = req.file;
   const bucket = req.body.bucket as string;
   const path = req.body.path as string;
@@ -26,7 +29,7 @@ router.post("/", upload.single("file"), async (req: Request, res: Response) => {
     return res.status(400).json({ error: "file, bucket and path are required" });
   }
 
-  const { error } = await supabase.storage.from(bucket).upload(path, file.buffer, {
+  const { error } = await supabaseAdmin.storage.from(bucket).upload(path, file.buffer, {
     contentType: file.mimetype,
     upsert: req.body.upsert === "true",
   });
@@ -35,7 +38,7 @@ router.post("/", upload.single("file"), async (req: Request, res: Response) => {
     return res.status(500).json({ error: error.message });
   }
 
-  const { data } = supabase.storage.from(bucket).getPublicUrl(path);
+  const { data } = supabaseAdmin.storage.from(bucket).getPublicUrl(path);
   return res.json({ publicUrl: data.publicUrl, path });
 });
 
@@ -59,12 +62,11 @@ router.post("/sign", async (req: Request, res: Response) => {
 
 // POST /api/upload/remove  body: { bucket, paths: string[] }
 router.post("/remove", async (req: Request, res: Response) => {
-  const supabase = req.supabase!;
   const { bucket, paths } = req.body || {};
   if (!bucket || !Array.isArray(paths)) {
     return res.status(400).json({ error: "bucket and paths[] are required" });
   }
-  const { error } = await supabase.storage.from(bucket).remove(paths);
+  const { error } = await supabaseAdmin.storage.from(bucket).remove(paths);
   if (error) {
     console.error("Storage remove error:", error);
     return res.status(500).json({ error: error.message });

@@ -12,6 +12,11 @@ const upload = multer({ storage: multer.memoryStorage() });
 // All employee-document routes require an authenticated user.
 router.use(requireAuth);
 
+function hasPermission(user: Request["user"], key: string): boolean {
+  const permissions: string[] = user?.user_metadata?.permissions || [];
+  return permissions.includes(key);
+}
+
 // GET - Fetch employee documents
 router.get("/", async (req: Request, res: Response) => {
   try {
@@ -50,7 +55,7 @@ router.post("/", upload.single("file"), async (req: Request, res: Response) => {
 
     const userRole = user.user_metadata?.role;
 
-    if (!["admin", "hr"].includes(userRole)) {
+    if (!["admin", "hr"].includes(userRole) && !hasPermission(user, "team.manage")) {
       return res.status(403).json({
         error: "Only admin and HR can upload documents",
       });
@@ -133,7 +138,7 @@ router.delete("/", async (req: Request, res: Response) => {
 
     const userRole = user.user_metadata?.role;
 
-    if (userRole !== "admin") {
+    if (userRole !== "admin" && !hasPermission(user, "team.manage")) {
       return res.status(403).json({
         error: "Only admin can delete documents",
       });

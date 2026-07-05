@@ -17,18 +17,24 @@ const router = Router();
 // All lead routes require an authenticated user.
 router.use(requireAuth);
 
+function hasPermission(user: Request["user"], key: string): boolean {
+  const permissions: string[] = user?.user_metadata?.permissions || [];
+  return permissions.includes(key);
+}
+
 // GET /api/leads  — list leads (role-scoped, filtered, paginated)
 router.get("/", async (req: Request, res: Response) => {
   const supabase = req.supabase!;
   const user = req.user!;
   const roles = req.roles!;
 
-  const isAdmin = roles.includes("admin");
+  const isAdmin = roles.includes("admin") || hasPermission(user, "leads.manage");
   const isSales = roles.some((r) => ["sales", "sales_specialist"].includes(r));
   const isMediaBuyer = roles.includes("media_buyer");
   const isStrategist = roles.includes("strategist");
+  const canViewLeads = hasPermission(user, "leads.view") || hasPermission(user, "leads.manage");
 
-  if (!isAdmin && !isSales && !isMediaBuyer && !isStrategist) {
+  if (!isAdmin && !isSales && !isMediaBuyer && !isStrategist && !canViewLeads) {
     return res.status(403).json({ error: "Forbidden" });
   }
 
@@ -143,7 +149,7 @@ router.post("/", async (req: Request, res: Response) => {
   const user = req.user!;
   const roles = req.roles!;
 
-  const isAdmin = roles.includes("admin");
+  const isAdmin = roles.includes("admin") || hasPermission(user, "leads.manage");
   const isSales = roles.some((r) => ["sales", "sales_specialist"].includes(r));
 
   if (!isAdmin && !isSales) {
@@ -234,9 +240,13 @@ router.post("/", async (req: Request, res: Response) => {
 // GET /api/leads/categories  — list lead categories
 router.get("/categories", async (req: Request, res: Response) => {
   const supabase = req.supabase!;
+  const user = req.user!;
   const roles = req.roles!;
 
-  const canAccessLeads = roles.some((role: string) => ALLOWED_LEADS_ROLES.includes(role));
+  const canAccessLeads =
+    roles.some((role: string) => ALLOWED_LEADS_ROLES.includes(role)) ||
+    hasPermission(user, "leads.view") ||
+    hasPermission(user, "leads.manage");
 
   if (!canAccessLeads) {
     return res.status(403).json({ error: "Forbidden" });
@@ -255,13 +265,13 @@ router.get("/categories", async (req: Request, res: Response) => {
   return res.json({ categories: data ?? [] });
 });
 
-// POST /api/leads/categories  — create a lead category (admin only)
+// POST /api/leads/categories  — create a lead category (admin or leads.manage)
 router.post("/categories", async (req: Request, res: Response) => {
   const supabase = req.supabase!;
   const user = req.user!;
   const roles = req.roles!;
 
-  const isAdmin = roles.includes("admin");
+  const isAdmin = roles.includes("admin") || hasPermission(user, "leads.manage");
 
   if (!isAdmin) {
     return res.status(403).json({ error: "Only admins can create categories" });
@@ -317,13 +327,13 @@ router.post("/categories", async (req: Request, res: Response) => {
   return res.status(201).json({ category: data });
 });
 
-// PATCH /api/leads/categories/:id  — update a category (admin only)
+// PATCH /api/leads/categories/:id  — update a category (admin or leads.manage)
 router.patch("/categories/:id", async (req: Request, res: Response) => {
   const supabase = req.supabase!;
   const user = req.user!;
   const roles = req.roles!;
 
-  if (!roles.includes("admin")) {
+  if (!roles.includes("admin") && !hasPermission(user, "leads.manage")) {
     return res.status(403).json({ error: "Only admins can manage categories" });
   }
 
@@ -361,12 +371,13 @@ router.patch("/categories/:id", async (req: Request, res: Response) => {
   return res.json({ category: data });
 });
 
-// DELETE /api/leads/categories/:id  — delete a category (admin only)
+// DELETE /api/leads/categories/:id  — delete a category (admin or leads.manage)
 router.delete("/categories/:id", async (req: Request, res: Response) => {
   const supabase = req.supabase!;
+  const user = req.user!;
   const roles = req.roles!;
 
-  if (!roles.includes("admin")) {
+  if (!roles.includes("admin") && !hasPermission(user, "leads.manage")) {
     return res.status(403).json({ error: "Only admins can manage categories" });
   }
 
@@ -637,7 +648,7 @@ router.put("/:id", async (req: Request, res: Response) => {
   const user = req.user!;
   const roles = req.roles!;
 
-  const isAdmin = roles.includes("admin");
+  const isAdmin = roles.includes("admin") || hasPermission(user, "leads.manage");
   const isSales = roles.some((r: string) => ["sales", "sales_specialist"].includes(r));
 
   if (!isAdmin && !isSales) {
@@ -724,7 +735,7 @@ router.delete("/:id", async (req: Request, res: Response) => {
   // Get user profile
   const { data: profile } = await supabase
     .from("profiles")
-    .select("role")
+    .select("role, permissions")
     .eq("id", user.id)
     .single();
 
@@ -732,7 +743,7 @@ router.delete("/:id", async (req: Request, res: Response) => {
     return res.status(404).json({ error: "Profile not found" });
   }
 
-  const isAdmin = profile.role === "admin";
+  const isAdmin = profile.role === "admin" || (profile.permissions || []).includes("leads.manage");
 
   // Only admin can delete leads (you can change this to allow sales to delete their own)
   if (!isAdmin) {

@@ -15,6 +15,10 @@ const router = Router();
 // All leave routes require an authenticated user.
 router.use(requireAuth);
 
+function hasProfilePermission(profile: { permissions?: string[] } | null, key: string): boolean {
+  return (profile?.permissions || []).includes(key);
+}
+
 // Helper: Calculate business days (excluding Fri/Sat)
 function calculateBusinessDays(start: string, end: string): number {
   const days = eachDayOfInterval({
@@ -106,11 +110,11 @@ router.post("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    const isPrivileged = hasAnyServerRole(profile, ["admin", "hr"]);
+    const isPrivileged = hasAnyServerRole(profile, ["admin", "hr"]) || hasProfilePermission(profile, "attendance.manage");
 
     const body = req.body;
     const { user_id, start_date, end_date, type, reason } = body;
@@ -160,11 +164,11 @@ router.delete("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    if (!hasAnyServerRole(profile, ["admin", "hr"])) {
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "attendance.manage")) {
       return res.status(403).json({ error: "Forbidden" });
     }
 
@@ -190,11 +194,11 @@ router.patch("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    if (!hasAnyServerRole(profile, ["admin", "hr"])) {
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "attendance.manage")) {
       return res.status(403).json({ error: "Forbidden" });
     }
 
@@ -242,11 +246,11 @@ router.get("/summary", async (req: Request, res: Response) => {
     // Authorization: Admin/HR or self
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    const isPrivileged = hasAnyServerRole(profile, ["admin", "hr"]);
+    const isPrivileged = hasAnyServerRole(profile, ["admin", "hr"]) || hasProfilePermission(profile, "attendance.manage");
     if (!isPrivileged && user.id !== employeeId) {
       return res.status(403).json({ error: "Forbidden" });
     }

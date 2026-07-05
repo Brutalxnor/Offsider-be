@@ -10,6 +10,10 @@ const router = Router();
 // All attendance routes require an authenticated user.
 router.use(requireAuth);
 
+function hasProfilePermission(profile: { permissions?: string[] } | null, key: string): boolean {
+  return (profile?.permissions || []).includes(key);
+}
+
 // Helper: Generate random 6-digit PIN
 function generateRandomPIN(): string {
   return Math.floor(100000 + Math.random() * 900000).toString();
@@ -133,7 +137,7 @@ router.get("/", async (req: Request, res: Response) => {
 
     const { data: profile, error: profileError } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
     if (profileError) {
@@ -144,8 +148,8 @@ router.get("/", async (req: Request, res: Response) => {
     const action = req.query.action as string | undefined;
 
     if (action === "daily-pin") {
-      // ✅ Multi-role check
-      if (!hasAnyServerRole(profile, ["admin", "hr"])) {
+      // ✅ Multi-role check, or an individually granted attendance.manage permission
+      if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "attendance.manage")) {
         return res.status(403).json({ error: "Forbidden. Only admin and HR can view daily PIN." });
       }
 
@@ -197,8 +201,9 @@ router.get("/", async (req: Request, res: Response) => {
 
     console.log(`GET /api/attendance params: startDate=${startDate}, endDate=${endDate}, status=${status}, page=${page}`);
 
-    // ✅ Multi-role check: only filter to own records if NOT admin/HR (in any role)
-    const isPrivilegedUser = hasAnyServerRole(profile, ["admin", "hr"]);
+    // ✅ Multi-role check: only filter to own records if NOT admin/HR (in any role),
+    // or an individually granted attendance.manage permission
+    const isPrivilegedUser = hasAnyServerRole(profile, ["admin", "hr"]) || hasProfilePermission(profile, "attendance.manage");
 
     // Determine if this is a "today only" query (same start and end date = today)
     const today = getCurrentDate();
@@ -671,12 +676,12 @@ router.patch("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    // ✅ Multi-role check
-    if (!hasAnyServerRole(profile, ["admin", "hr"])) {
+    // ✅ Multi-role check, or an individually granted attendance.manage permission
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "attendance.manage")) {
       return res.status(403).json({ error: "Forbidden. Only admin/HR can update attendance." });
     }
 
@@ -748,12 +753,12 @@ router.delete("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    // ✅ Multi-role check for admin
-    if (!isServerAdmin(profile)) {
+    // ✅ Multi-role check for admin, or an individually granted attendance.manage permission
+    if (!isServerAdmin(profile) && !hasProfilePermission(profile, "attendance.manage")) {
       return res.status(403).json({ error: "Forbidden. Only admin can perform this action." });
     }
 

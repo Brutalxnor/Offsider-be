@@ -15,15 +15,16 @@ router.get("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    // ✅ Multi-role check: allow if user has admin or hr in primary OR additional_roles
+    // ✅ Multi-role check: allow if user has admin or hr in primary OR additional_roles,
+    // or an individually granted attendance.manage permission
     const primaryRole = profile?.role || "";
     const additionalRoles = (profile?.additional_roles as string[]) || [];
     const allRoles = [primaryRole, ...additionalRoles];
-    const hasAccess = allRoles.some(role => ["admin", "hr"].includes(role));
+    const hasAccess = allRoles.some(role => ["admin", "hr"].includes(role)) || (profile?.permissions || []).includes("attendance.manage");
 
     if (!hasAccess) {
       return res.status(403).json({ error: "Forbidden" });

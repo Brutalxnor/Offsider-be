@@ -7,7 +7,9 @@ const router = Router();
 router.use(requireAuth);
 
 function isAdmin(req: Request): boolean {
-  return req.user?.user_metadata?.role === "admin";
+  if (req.user?.user_metadata?.role === "admin") return true;
+  const permissions: string[] = req.user?.user_metadata?.permissions || [];
+  return permissions.includes("team.manage");
 }
 
 // GET /api/role-templates — list saved role templates

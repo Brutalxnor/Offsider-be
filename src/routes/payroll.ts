@@ -11,6 +11,10 @@ const router = Router();
 // All payroll routes require an authenticated user.
 router.use(requireAuth);
 
+function hasProfilePermission(profile: { permissions?: string[] } | null, key: string): boolean {
+  return (profile?.permissions || []).includes(key);
+}
+
 async function generatePayrollPDFToSupabase(
   supabase: SupabaseClient,
   employee: {
@@ -328,7 +332,7 @@ router.get("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
@@ -336,8 +340,9 @@ router.get("/", async (req: Request, res: Response) => {
     const month = req.query.month as string | undefined;
     const year = req.query.year as string | undefined;
 
-    // ✅ Multi-role check: If not admin/hr (in any role), force employeeId to current user
-    if (!hasAnyServerRole(profile, ["admin", "hr"])) {
+    // ✅ Multi-role check: If not admin/hr (in any role) or granted payroll.manage,
+    // force employeeId to current user
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "payroll.manage")) {
       employeeId = user.id;
     }
 
@@ -374,12 +379,12 @@ router.post("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    // ✅ Multi-role check
-    if (!hasAnyServerRole(profile, ["admin", "hr"]))
+    // ✅ Multi-role check, or an individually granted payroll.manage permission
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "payroll.manage"))
       return res.status(403).json({ error: "Forbidden" });
 
     const body = req.body;
@@ -493,12 +498,12 @@ router.patch("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    // ✅ Multi-role check
-    if (!hasAnyServerRole(profile, ["admin", "hr"]))
+    // ✅ Multi-role check, or an individually granted payroll.manage permission
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "payroll.manage"))
       return res.status(403).json({ error: "Forbidden" });
 
     const { payrollId, status } = req.body;
@@ -530,12 +535,12 @@ router.delete("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role, additional_roles")
+      .select("role, additional_roles, permissions")
       .eq("id", user.id)
       .single();
 
-    // ✅ Multi-role check
-    if (!hasAnyServerRole(profile, ["admin", "hr"]))
+    // ✅ Multi-role check, or an individually granted payroll.manage permission
+    if (!hasAnyServerRole(profile, ["admin", "hr"]) && !hasProfilePermission(profile, "payroll.manage"))
       return res.status(403).json({ error: "Forbidden" });
 
     const payrollId = req.query.payrollId as string | undefined;

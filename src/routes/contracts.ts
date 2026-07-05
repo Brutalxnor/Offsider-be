@@ -10,6 +10,11 @@ const router = Router();
 // All contract routes require an authenticated user.
 router.use(requireAuth);
 
+function hasPermission(user: Request["user"], key: string): boolean {
+  const permissions: string[] = user?.user_metadata?.permissions || [];
+  return permissions.includes(key);
+}
+
 async function generateContractPDFToSupabase(
   supabase: SupabaseClient,
   employee: {
@@ -232,11 +237,11 @@ router.post("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
-    if (!["admin", "hr"].includes(profile?.role))
+    if (!["admin", "hr"].includes(profile?.role) && !(profile?.permissions || []).includes("contracts.manage"))
       return res.status(403).json({ error: "Forbidden" });
 
     const body = req.body;
@@ -300,11 +305,11 @@ router.patch("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
-    if (!["admin", "hr"].includes(profile?.role))
+    if (!["admin", "hr"].includes(profile?.role) && !(profile?.permissions || []).includes("contracts.manage"))
       return res.status(403).json({ error: "Forbidden" });
 
     const { contractId, status } = req.body;
@@ -337,11 +342,11 @@ router.delete("/", async (req: Request, res: Response) => {
 
     const { data: profile } = await supabase
       .from("profiles")
-      .select("role")
+      .select("role, permissions")
       .eq("id", user.id)
       .single();
 
-    if (!["admin"].includes(profile?.role))
+    if (!["admin"].includes(profile?.role) && !(profile?.permissions || []).includes("contracts.manage"))
       return res.status(403).json({ error: "Forbidden - Admin only" });
 
     const contractId = req.query.contractId as string | undefined;
